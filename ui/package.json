@@ -26,7 +26,7 @@
     "url-loader": "0.5.7",
     "webpack": "1.13.2",
     "webpack-livereload-plugin": "^0.9.0",
-    "webpack-dev-server": "1.16.2"
+    "webpack-dev-server": "5.2.6"
   },
   "scripts": {
     "start": "`npm bin`/webpack-dev-server --port 7000 --progress --watch --host 0.0.0.0 --colors",
